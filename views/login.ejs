@@ -10,6 +10,9 @@
 </head>
 
 <body>
+
+    <a href="/login" class="btn btn-primary">Admin Login</a>
+    <a href="/olduser/login" class="btn btn-primary">Existing-user Login</a>
     <div class="container d-flex justify-content-center align-items-center min-vh-100">
         <div class="row border rounded-5 p-3 bg-white shadow box-area">
             <div class="col-md-6 left-box d-flex justify-content-center align-items-center flex-column"
@@ -29,7 +32,7 @@
                         <h2>HELLO</h2>
                         <p>we are happy to connect</p>
                     </div>
-                    <form action="/login" method="post">
+                    <form action="/home" method="post">
                         <div class="input mb-3">
                             <div class="form-floating mb-3">
                                 <input type="email" class="form-control" id="email" placeholder="sde@gmail.com" name="email"
@@ -40,15 +43,15 @@
 
                         <div class="input mb-3">
                             <div class="form-floating mb-3">
-                                <input type="text" class="form-control" id="applicationnum" placeholder="number"
-                                    name="applicationnum" maxlength="12"   required>
+                                <input type="number" class="form-control" id="applicationnum" placeholder="Application number"
+                                    name="applicationnum" maxlength="12" required>
                                 <label for="applicationnum">Application number</label>
                             </div>
-                        </div>
+                        </div>                        
 
                         <div class="input mb-3">
                             <div class="form-floating mb-3">
-                                <input type="text" class="form-control" id="mobilenum" name="mobilenum"
+                                <input type="number" class="form-control" id="mobilenum" name="mobilenum"
                                     placeholder="mobilenumber" maxlength="10"  required>
                                 <label for="mobilenum">Mobile number</label>
                             </div>
