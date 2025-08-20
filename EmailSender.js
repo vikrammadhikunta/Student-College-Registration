@@ -1,5 +1,4 @@
 const nodejsmailer = require('nodemailer');
-
 // Mail options template
 const mailOptions = {
     from: 'vmadhikunta@gmail.com',
